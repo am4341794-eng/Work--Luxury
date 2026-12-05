@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://am4341794-eng.github.io/Work--Luxury/sitemap.xml
